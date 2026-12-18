@@ -1,33 +1,50 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Preetham Dundigalla
-===========================================================================================================================================
+# Preetham Kumar Dundigalla
 
-A B.Tech student at VIT-AP passionate about transforming data into impactful solutions. 💡 What I do: Build scalable Machine Learning models and optimize them for real-world applications (e.g., sentiment analysis, handwriting recognition). Design cloud-based systems leveraging my AWS Solution Architect certification. Craft data pipelines for efficient data cleaning, visualization, and analytics. 🚀 Achievements: Global nominee at the NASA Space Apps Challenge for innovative data visualization solutions. Developed ML content and tutorials for 300+ learners on Geeks for Geeks. Led national-scale events and tech workshops as a student coordinator. 🌱 Always exploring the intersection of AI, cloud, and decision sciences.
+**Backend-focused Software Engineer** specializing in Java, Spring Boot and Microservices, with hands-on Full Stack development experience.
 
-* 🌍  I'm based in India
-* 🖥️  See my portfolio at [My Portfolio](http://gamma.app/docs/Preetham-Kumar-Dundigalla-Unleashing-Potential-ld281euiqvu47c8)
-* ✉️  You can contact me at [dundigallapreetham6@gmail.com](mailto:dundigallapreetham6@gmail.com)
-* 🧠  I'm learning GenAI
-* 🤝  I'm open to collaborating on any machine learning projects
-* ⚡  Somewhere between 'Hello World' and 'Goodbye Bugs,' you’ll find me. 🧑‍💻
+I work as a Backend Developer at Cognizant (1.5 years) on the Kotak Life Insurance project. I build and maintain Spring Boot microservices and REST APIs there. The work includes service-to-service integration, validation and exception handling, MySQL and MongoDB data access, Elasticsearch-based log analysis, and unit tests with JUnit 5 and Mockito. I also debug and resolve production issues. Based in Hyderabad.
 
-### Skills
+## What I work with
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate%20%2F%20JPA-59666C?style=flat&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-<p align="left">
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
-</p>
+- **Backend:** Java, Spring Boot, Spring MVC, Spring Security (JWT, role-based access), Spring Data JPA, Hibernate, Spring Cloud (Eureka, Gateway, OpenFeign), REST API design, Maven
+- **Data:** MySQL, MongoDB, Elasticsearch
+- **Testing and API tooling:** JUnit 5, Mockito, Swagger / OpenAPI, Postman, Git
+- **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS
+- **Workflow:** AI-assisted development with Claude and Claude Code
 
+## Featured projects
 
-### Socials
+| Project | What it is | Stack |
+|---|---|---|
+| [blog-site](https://github.com/Preetham-103/blog-site) | Blog platform split into user, blog and engagement (comments, likes, notifications) microservices behind an API gateway, with an Angular frontend | Spring Boot · Spring Cloud Gateway · Spring Data JPA · Angular |
+| [Book-Store-Management-Backend](https://github.com/Preetham-103/Book-Store-Management-Backend) | Book store backend of seven services (book, inventory, cart, order, payment, review, user) with service discovery, a JWT-secured gateway and Feign calls between services | Spring Boot · Spring Cloud (Eureka, Gateway, OpenFeign) · JWT · MySQL |
+| [Book-Store-Management-Frontend](https://github.com/Preetham-103/Book-Store-Management-Frontend) | Customer catalog, cart and admin dashboard for the book store | React · Vite |
+| [expense-tracker-api-first](https://github.com/Preetham-103/expense-tracker-api-first) | Contract-first expense API: OpenAPI spec first, then generated Spring interfaces implemented with a JPA service layer | OpenAPI · Spring Boot · Spring Data JPA |
+| [Employee-Managment-System](https://github.com/Preetham-103/Employee-Managment-System) | Employee CRUD API with Bean Validation, custom exceptions and a global exception handler, plus Mockito unit tests | Spring Boot · JUnit 5 · Mockito |
 
-<p align="left"> <a href="https://discord.com/users/preetham103" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/Preetham-103" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/preetham_dundigalla" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/Preetham Dundigalla " target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+## Highlights
 
-### Badges
+- API gateway as the single entry point for three Spring Boot services, with CORS handled in one place (blog-site)
+- Service discovery with Eureka and inter-service calls with OpenFeign across seven services (Book Store)
+- JWT validation at the gateway before requests reach downstream services (Book Store)
+- Request DTOs with Bean Validation and a consistent error response from `@RestControllerAdvice` in every service (blog-site)
+- Contract-first API design with OpenAPI Generator (expense-tracker-api-first)
 
-<b>Top Repositories</b>
+## Also on GitHub
 
-<div width="100%" align="center"><a href="https://github.com/Preetham-103/Fine-Tuning" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham-103&repo=Fine-Tuning&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en" /></a><a href="https://github.com/Preetham-103/LeetCode_Preetham" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham-103&repo=LeetCode_Preetham&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+DSA practice in Java: [neetcode-submissions](https://github.com/Preetham-103/neetcode-submissions) and [LeetCode_Preetham](https://github.com/Preetham-103/LeetCode_Preetham).
 
-<br /><br /><br /><br /><br />
+## Connect
 
-<div width="100%" align="center"><a href="https://github.com/Preetham-103/Qdrant_Vector_Database" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham-103&repo=Qdrant_Vector_Database&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en" /></a><a href="https://github.com/Preetham-103/NASA-Space-Science" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Preetham-103&repo=NASA-Space-Science&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en" /></a></div>
+[Portfolio](https://preetham-103.github.io) · [LinkedIn](https://www.linkedin.com/in/preetham-dundigalla-b77283228)
